@@ -10,6 +10,12 @@ El conjunto de datos describe una empresa de telecomunicaciones ficticia; los
 resultados son educativos y no deben utilizarse como predicciones para una empresa
 real sin una validación adicional.
 
+## Informe complementario
+
+El [informe final en PDF](Informe_Entrega_Final_Dennys_Parra.pdf) presenta la
+arquitectura del pipeline, la metodología, los resultados, sus limitaciones y
+las indicaciones de reproducibilidad con tablas y gráficos.
+
 ## Flujo del proyecto
 
 ```text
@@ -186,6 +192,7 @@ base desde cero sin borrar datos existentes.
 .
 ├── .env.example
 ├── .gitignore
+├── Informe_Entrega_Final_Dennys_Parra.pdf
 ├── README.md
 ├── consigna-final-16.md
 ├── requirements.txt
